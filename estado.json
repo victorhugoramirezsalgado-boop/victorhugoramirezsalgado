@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-12-01",
   "titular": "Víctor Hugo Ramírez Salgado",
   "lema": "Comercio internacional, logística portuaria y desarrollo. Autor de El Cubo de la Comunicación (33)©.",
   "trayectoria": [
@@ -530,6 +530,41 @@
       "obra": "VHRS-118 · El Corazón de la tabla periódica",
       "registro": "2611187687748",
       "fecha": "18 nov 2026"
+    },
+    {
+      "obra": "Sostopía©",
+      "registro": "2612017820489",
+      "fecha": "1 dic 2026"
+    },
+    {
+      "obra": "Sensotopía©",
+      "registro": "2612017820502",
+      "fecha": "1 dic 2026"
+    },
+    {
+      "obra": "Salvatopía©",
+      "registro": "2612017820540",
+      "fecha": "1 dic 2026"
+    },
+    {
+      "obra": "Hipertopía©",
+      "registro": "2612017820564",
+      "fecha": "1 dic 2026"
+    },
+    {
+      "obra": "Conotopía© · definición de la rama de contenedores y logística",
+      "registro": "2612017820601",
+      "fecha": "1 dic 2026"
+    },
+    {
+      "obra": "Cosmotopía©",
+      "registro": "2612017820663",
+      "fecha": "1 dic 2026"
+    },
+    {
+      "obra": "CCTT · Centro de Control de Tráfico Terrestre · versión 2.0 (técnica, privada)",
+      "registro": "2612017820809",
+      "fecha": "1 dic 2026"
     }
   ],
   "fuentes": [
@@ -1093,6 +1128,14 @@
       "clase": "9",
       "expediente": "3741790",
       "fecha": "9 nov 2026",
+      "estatus": "En trámite"
+    },
+    {
+      "signo": "SOSistem™ · nodo y dispositivo de alerta",
+      "tramite": "Modelo de utilidad",
+      "clase": "—",
+      "expediente": "",
+      "fecha": "10 nov 2026",
       "estatus": "En trámite"
     }
   ]
