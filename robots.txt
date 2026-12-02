@@ -1,0 +1,8 @@
+# © 2026 Víctor Hugo Ramírez Salgado
+User-agent: *
+Allow: /
+Disallow: /privado/
+Disallow: /propuesta/
+Disallow: /herramientas/
+
+Sitemap: https://victorhugoramirezsalgado.com/sitemap.xml
