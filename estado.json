@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "titular": "Víctor Hugo Ramírez Salgado",
   "lema": "Comercio internacional, logística portuaria y desarrollo. Autor de El Cubo de la Comunicación (33)©.",
   "trayectoria": [
@@ -462,6 +462,11 @@
       "fecha": "9 oct 2026"
     },
     {
+      "obra": "Sistema del Código de Comunicación del Cubo (33)© · codificada y representación gráfica del Cubo",
+      "registro": "2610257441013",
+      "fecha": "25 oct 2026"
+    },
+    {
       "obra": "Cubo Morse©",
       "registro": "2610257441754",
       "fecha": "25 oct 2026"
@@ -527,9 +532,44 @@
       "fecha": "9 nov 2026"
     },
     {
+      "obra": "Obra privada",
+      "registro": "2611097590152",
+      "fecha": "9 nov 2026"
+    },
+    {
+      "obra": "Obra privada",
+      "registro": "2611097590411",
+      "fecha": "9 nov 2026"
+    },
+    {
+      "obra": "Obra privada",
+      "registro": "2611097590442",
+      "fecha": "9 nov 2026"
+    },
+    {
+      "obra": "Obra privada",
+      "registro": "2611097590466",
+      "fecha": "9 nov 2026"
+    },
+    {
+      "obra": "Hipercubo 33© · Econotopía© 3.0 · lenguaje multinumérico y multidimensional del Cubo de la Comunicación",
+      "registro": "2611097590497",
+      "fecha": "9 nov 2026"
+    },
+    {
       "obra": "VHRS-118 · El Corazón de la tabla periódica",
       "registro": "2611187687748",
       "fecha": "18 nov 2026"
+    },
+    {
+      "obra": "Control y trazabilidad de ortoedros© · anteproyecto doctoral (CETYS)",
+      "registro": "2611207707425",
+      "fecha": "20 nov 2026"
+    },
+    {
+      "obra": "Obra privada",
+      "registro": "2611237733234",
+      "fecha": "23 nov 2026"
     },
     {
       "obra": "Sostopía©",
@@ -567,9 +607,19 @@
       "fecha": "1 dic 2026"
     },
     {
+      "obra": "Logotipo de Hipertopía©",
+      "registro": "2612027822343",
+      "fecha": "2 dic 2026"
+    },
+    {
+      "obra": "Econotopía© 3.0 · Hipercubo 33© · memoria técnica del lenguaje multidimensional del Cubo de la Comunicación",
+      "registro": "2612027822350",
+      "fecha": "2 dic 2026"
+    },
+    {
       "obra": "HiperTopía T³© · VHRS Intertopía Time Cube · reloj de pulsera conectado con tres cubos (expediente técnico ilustrado v2.1)",
       "registro": "2612027822817",
-      "fecha": "1 dic 2026"
+      "fecha": "2 dic 2026"
     }
   ],
   "fuentes": [

@@ -161,7 +161,7 @@
 ### 近海航运与恩塞纳达—圣迭戈渡轮
 2014 年从桑坦德文凭课程归来后，他向港口发展与管理总局（CGPMM）建议在恩塞纳达开展近海航运（*Short Sea Shipping*），作为 3 个项目之一。这是当前恩塞纳达—圣迭戈渡轮的前身：海军部已将该项目授予 Azteca Ferries，可载客 330 人。下加利福尼亚州当局估计其[可能于 2026 年 12 月开始运营](https://www.sandiegored.com/en/news/long-awaited-ensenada-san-diego-ferry-could-launch-by-years-end/)（[SanDiegoRed，2026](https://www.sandiegored.com/en/news/ensenada-san-diego-ferry-docks-in-baja-california-service-to-begin-soon)）。
 ## 知识产权
-根据 victorhugoramirezsalgado.com 上公布的证明，他在 Safe Creative 登记了 32 件作品，另有一件商标申请正在墨西哥工业产权局（IMPI）审理中。
+根据 victorhugoramirezsalgado.com 上公布的证明，他在 Safe Creative 登记了 44 件作品，另有 2 项附 NOM-151 保存证明的网页认证，另有一件商标申请正在墨西哥工业产权局（IMPI）审理中。
 ### 向西班牙皇家语言学院提交的概念
 | 概念 | 日期 | 状态 |
 | **Intertopía©**，新词与概念提案 | 2026 年 2 月 | 已提交 RAE（正在为 DLE 第 24 版进行研究）；已在 Safe Creative 登记（2602144563892） |
@@ -197,7 +197,7 @@
 | 24 | SOSistem™ 平台，A 系列（6.7 至 7.4）与 B 系列（7.5.0 至 B.8.2.2） | 2611097590053 |
 | 25 | 立方体游戏© 与学习立方体©（游戏 360、三个级别及语言立方体） | 2611097590138 |
 | 26 | 超立方体 33©，Econotopía© 3.0：沟通立方体的多数字、多维语言 | 2611097590497 |
-另有 5 件已登记的非公开作品，标题不予公布：2611037540810、2611097590152、2611097590411、2611097590442 和 2611097590466。此外还有 VHRS-118“元素周期表之心”（2611187687748）。合计 32 项登记，均可在 Safe Creative 按编号核验。
+另有 6 件已登记的非公开作品，标题不予公布：2611037540810、2611097590152、2611097590411、2611097590442、2611097590466 和 2611237733234。此外还有 VHRS-118“元素周期表之心”（2611187687748）。截至 2026 年 12 月 2 日共 44 项登记，均可在 Safe Creative 按编号核验。
 ### 作者网站
 | 项目 | 网站 |
 | Víctor Hugo Ramírez Salgado：作品库与登记面板 | victorhugoramirezsalgado.com（及 /panel、/hipercubo33） |

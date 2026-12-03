@@ -161,7 +161,7 @@ Le delegazioni senza articolo pubblico sono incluse sotto la dichiarazione di ve
 ### Trasporto marittimo a corto raggio e traghetto Ensenada–San Diego
 Nel 2014, al ritorno dal diploma di Santander, ha proposto alla Direzione Generale di Promozione e Amministrazione Portuale (CGPMM) di applicare a Ensenada il trasporto marittimo a corto raggio (*Short Sea Shipping*), come uno di 3 progetti. È l'antecedente dell'attuale traghetto Ensenada–San Diego: il Ministero della Marina ha aggiudicato il progetto ad Azteca Ferries, con capacità di 330 passeggeri. Le autorità della Bassa California stimano che [potrebbe entrare in servizio nel dicembre 2026](https://www.sandiegored.com/en/news/long-awaited-ensenada-san-diego-ferry-could-launch-by-years-end/) ([SanDiegoRed, 2026](https://www.sandiegored.com/en/news/ensenada-san-diego-ferry-docks-in-baja-california-service-to-begin-soon)).
 ## Proprietà intellettuale
-Ha 32 opere registrate presso Safe Creative, oltre a una domanda di marchio in corso presso l'Istituto Messicano della Proprietà Industriale (IMPI), secondo l'attestato pubblicato su victorhugoramirezsalgado.com.
+Ha 44 opere registrate presso Safe Creative e 2 certificazioni di pagine web con attestato NOM-151, oltre a una domanda di marchio in corso presso l'Istituto Messicano della Proprietà Industriale (IMPI), secondo l'attestato pubblicato su victorhugoramirezsalgado.com.
 ### Concetto presentato alla Real Academia Española
 | Concetto | Data | Stato |
 | **Intertopía©**, neologismo e proposta concettuale | Febbraio 2026 | Proposto alla RAE (in esame per la 24ª edizione del DLE); registrato presso Safe Creative (2602144563892) |
@@ -197,7 +197,7 @@ Ha 32 opere registrate presso Safe Creative, oltre a una domanda di marchio in c
 | 24 | Piattaforma SOSistem™, serie A (da 6.7 a 7.4) e serie B (da 7.5.0 a B.8.2.2) | 2611097590053 |
 | 25 | Gioco del Cubo© e Cubo dell'Apprendimento© (Gioco 360, tre livelli e Cubo della Lingua) | 2611097590138 |
 | 26 | Ipercubo 33©, Econotopía© 3.0: linguaggio multinumerico e multidimensionale del Cubo della Comunicazione | 2611097590497 |
-Ha inoltre 5 opere private registrate, i cui titoli non sono pubblicati: 2611037540810, 2611097590152, 2611097590411, 2611097590442 e 2611097590466. A queste si aggiunge VHRS-118 «Cuore della tavola periodica» (2611187687748). Totale: 32 registrazioni, tutte verificabili tramite numero su Safe Creative.
+Ha inoltre 6 opere private registrate, i cui titoli non sono pubblicati: 2611037540810, 2611097590152, 2611097590411, 2611097590442, 2611097590466 e 2611237733234. A queste si aggiunge VHRS-118 «Cuore della tavola periodica» (2611187687748). Totale al 2 dicembre 2026: 44 registrazioni, tutte verificabili tramite numero su Safe Creative.
 ### Siti web dell'autore
 | Progetto | Sito |
 | Víctor Hugo Ramírez Salgado: biblioteca delle opere e pannello delle registrazioni | victorhugoramirezsalgado.com (e /panel, /hipercubo33) |

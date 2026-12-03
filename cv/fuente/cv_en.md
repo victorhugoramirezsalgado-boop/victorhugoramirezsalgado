@@ -161,7 +161,7 @@ Delegations without a public article are included under the declaration of truth
 ### Short sea shipping and the Ensenada–San Diego ferry
 In 2014, on returning from the Santander diploma, he proposed to the Directorate General for Port Development and Administration (CGPMM) that *Short Sea Shipping* be applied in Ensenada, as one of 3 projects. It is the precursor of the current Ensenada–San Diego ferry: the Ministry of the Navy awarded the project to Azteca Ferries, with capacity for 330 passengers. Baja California authorities estimate that it [could begin operations in December 2026](https://www.sandiegored.com/en/news/long-awaited-ensenada-san-diego-ferry-could-launch-by-years-end/) ([SanDiegoRed, 2026](https://www.sandiegored.com/en/news/ensenada-san-diego-ferry-docks-in-baja-california-service-to-begin-soon)).
 ## Intellectual property
-He holds 32 works registered with Safe Creative, plus a trademark application in progress before the Mexican Institute of Industrial Property (IMPI), according to the certificate published at victorhugoramirezsalgado.com.
+He holds 44 works registered with Safe Creative and 2 web page certifications with a NOM-151 record, plus 2 applications in progress (SOSistem™ trademark and utility model) before the Mexican Institute of Industrial Property (IMPI), according to the certificate published at victorhugoramirezsalgado.com.
 ### Concept submitted to the Royal Spanish Academy
 | Concept | Date | Status |
 | **Intertopía©**, neologism and conceptual proposal | February 2026 | Submitted to the RAE (under study for the 24th edition of the DLE); registered with Safe Creative (2602144563892) |
@@ -197,7 +197,7 @@ He holds 32 works registered with Safe Creative, plus a trademark application in
 | 24 | SOSistem™ platform, series A (6.7 to 7.4) and series B (7.5.0 to B.8.2.2) | 2611097590053 |
 | 25 | Cube Game© and Learning Cube© (Game 360, three levels and Language Cube) | 2611097590138 |
 | 26 | Hypercube 33©, Econotopía© 3.0: multinumeric and multidimensional language of the Communication Cube | 2611097590497 |
-He also holds 5 registered private works whose titles are not published: 2611037540810, 2611097590152, 2611097590411, 2611097590442 and 2611097590466. To these is added VHRS-118 “Heart of the periodic table” (2611187687748). Total: 32 registrations, all verifiable by number at Safe Creative.
+He also holds 6 registered private works whose titles are not published: 2611037540810, 2611097590152, 2611097590411, 2611097590442, 2611097590466 and 2611237733234. To these is added VHRS-118 “Heart of the periodic table” (2611187687748). Total as of 2 December 2026: 44 registrations, all verifiable by number at Safe Creative.
 ### Author's websites
 | Project | Site |
 | Víctor Hugo Ramírez Salgado: library of works and registration panel | victorhugoramirezsalgado.com (and /panel, /hipercubo33) |

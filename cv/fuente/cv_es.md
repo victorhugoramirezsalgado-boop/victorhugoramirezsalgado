@@ -161,7 +161,7 @@ Las comitivas sin nota pública se incluyen bajo la declaración de veracidad qu
 ### Transporte marítimo de corta distancia y ferry Ensenada–San Diego
 En 2014, al volver del diplomado de Santander, propuso ante la Dirección General de Fomento y Administración Portuaria (CGPMM) aplicar en Ensenada el Transporte Marítimo de Corta Distancia (*Short Sea Shipping*), como uno de 3 proyectos. Es el antecedente del actual ferry Ensenada–San Diego: la Secretaría de Marina adjudicó el proyecto a Azteca Ferries, con capacidad para 330 pasajeros. Las autoridades de Baja California estiman que [podría iniciar operaciones en diciembre de 2026](https://www.sandiegored.com/en/news/long-awaited-ensenada-san-diego-ferry-could-launch-by-years-end/) ([SanDiegoRed, 2026](https://www.sandiegored.com/en/news/ensenada-san-diego-ferry-docks-in-baja-california-service-to-begin-soon)).
 ## Propiedad intelectual
-Tiene 32 obras registradas en Safe Creative, además de una solicitud de marca en trámite ante el IMPI, según la constancia publicada en victorhugoramirezsalgado.com.
+Tiene 44 obras registradas en Safe Creative y 2 certificaciones de página web con constancia NOM-151, además de 2 trámites ante el IMPI (marca y modelo de utilidad de SOSistem™), según la constancia publicada en victorhugoramirezsalgado.com.
 ### Concepto ante la Real Academia Española
 | Concepto | Fecha | Estatus |
 | **Intertopía©**, neologismo y propuesta conceptual | Febrero de 2026 | Propuesto a la RAE (en estudio para la 24.ª edición del DLE); registrado en Safe Creative (2602144563892) |
@@ -197,7 +197,7 @@ Tiene 32 obras registradas en Safe Creative, además de una solicitud de marca e
 | 24 | Plataforma SOSistem™, serie A (6.7 a 7.4) y serie B (7.5.0 a B.8.2.2) | 2611097590053 |
 | 25 | Juego del Cubo© y Cubo de Aprendizaje© (Juego 360, tres niveles y Cubo del Idioma) | 2611097590138 |
 | 26 | Hipercubo 33©, Econotopía© 3.0: lenguaje multinumérico y multidimensional del Cubo de la Comunicación | 2611097590497 |
-Además tiene 5 obras privadas registradas, cuyos títulos no se publican: 2611037540810, 2611097590152, 2611097590411, 2611097590442 y 2611097590466. A estas se suma VHRS-118 «Corazón de la tabla periódica» (2611187687748). Total: 32 registros, todos verificables por su número en Safe Creative.
+Además tiene 6 obras privadas registradas, cuyos títulos no se publican: 2611037540810, 2611097590152, 2611097590411, 2611097590442, 2611097590466 y 2611237733234. A estas se suma VHRS-118 «Corazón de la tabla periódica» (2611187687748). Total al 2 de diciembre de 2026: 44 registros, todos verificables por su número en Safe Creative.
 ### Sitios web del autor
 | Proyecto | Sitio |
 | Víctor Hugo Ramírez Salgado: biblioteca de obras y panel de registros | victorhugoramirezsalgado.com (y /panel, /hipercubo33) |
