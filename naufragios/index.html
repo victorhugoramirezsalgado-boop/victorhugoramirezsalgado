@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registro Mundial de Buques Varados y Hundidos · Víctor Hugo Ramírez Salgado</title>
+<meta name="description" content="Propuesta de un registro mundial de buques varados y hundidos, con carta náutica dedicada, identificador único, actualización web y microboya de señalización. Obra de Víctor Hugo Ramírez Salgado, Safe Creative 2610317507550.">
+<meta name="author" content="Víctor Hugo Ramírez Salgado">
+<meta name="theme-color" content="#1D4E6E">
+<link rel="canonical" href="https://victorhugoramirezsalgado.com/naufragios/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--concha:#F8F5EE;--beige:#EDE3CF;--beige-o:#D9C9A8;--azul:#1D4E6E;--azul-o:#143A53;--gris:#5B6670;--negro:#2B2F33;--amarillo:#E2B33C;--verde:#3F7D5A;--rojo:#B5362A;--line:#D8D2C4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--concha);color:var(--negro);font:400 17px/1.65 "Archivo",system-ui,sans-serif}
+a{color:var(--azul);text-decoration-color:var(--amarillo);text-decoration-thickness:2px;text-underline-offset:3px}
+.barra{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 20px;background:var(--azul);border-bottom:4px solid var(--amarillo)}
+.regreso{color:#fff;text-decoration:none;font-weight:700;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:4px 10px;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.idioma{display:flex;align-items:center;gap:6px;color:#fff}
+.idioma select{font:inherit;font-size:14px;border-radius:6px;padding:4px 6px;max-width:150px}
+main{max-width:1000px;margin:0 auto;padding:0 20px 56px;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.cabeza{margin:0 -20px;padding:28px 20px;background:var(--beige);border-bottom:1px solid var(--beige-o)}
+.estatus{font-size:13px;border:1.5px solid #9A6B00;color:#9A6B00;border-radius:999px;padding:1px 9px}
+h1{margin:.3em 0 0;font-weight:800;font-stretch:115%;font-size:clamp(28px,5vw,46px);line-height:1.08;color:var(--azul-o);cursor:pointer}
+#morse{color:var(--azul);font-size:14px;min-height:1.4em;word-break:break-word}
+h2{font-weight:800;font-size:clamp(22px,3.2vw,28px);color:var(--azul-o);margin:40px 0 12px;padding-bottom:6px;border-bottom:3px solid var(--amarillo);display:inline-block}
+p,li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.indice{margin:26px 0 0;padding:14px 22px;background:var(--concha);border:1px solid var(--line);border-left:6px solid var(--azul)}
+.indice b{color:var(--azul-o)}
+.indice ol{columns:2;column-gap:28px;margin:6px 0 0;padding-left:22px}
+.indice li{text-align:left;break-inside:avoid}
+.indice a{text-decoration:none}
+@media (max-width:600px){.indice ol{columns:1}}
+section{scroll-margin-top:76px}
+ol.obj li{margin:.35em 0}
+.rejilla{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+@media (max-width:720px){.rejilla{grid-template-columns:1fr}}
+.dibujo{background:linear-gradient(#EAF2F6 0 48%,#1D4E6E 48% 100%);border:1px solid var(--line);border-radius:10px;padding:10px}
+.dibujo svg{width:100%;height:auto;display:block}
+.tabla{list-style:none;padding:0;margin:0}
+.tabla li{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;padding:10px 0;border-bottom:1px solid var(--line);text-align:left}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+th{background:var(--azul);color:#fff;text-align:left;padding:8px 10px}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.nota{font-size:15px;color:var(--gris)}
+.pendiente{text-decoration:underline dotted var(--rojo)}
+.refs{font-size:14px;color:var(--gris);padding-left:20px}
+.refs li{word-break:break-word}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--gris)}
+</style>
+</head>
+<body>
+<header class="barra">
+  <a class="regreso" href="../">&larr; Víctor Hugo Ramírez Salgado</a>
+  <label class="idioma">🌐 <select id="idioma" aria-label="Idioma"><option value="">Español</option>
+<optgroup label="ONU"><option value="en">English</option><option value="fr">Français</option><option value="ar">العربية</option><option value="zh-CN">中文</option><option value="ru">Русский</option></optgroup>
+<optgroup label="Europa"><option value="pt">Português</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="ro">Română</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option></optgroup>
+<optgroup label="Asia"><option value="ja">日本語</option><option value="ko">한국어</option><option value="hi">हिन्दी</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="id">Bahasa Indonesia</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="fa">فارسی</option></optgroup>
+<optgroup label="Regionales"><option value="yua">Maya yucateco</option><option value="nhe">Náhuatl</option></optgroup></select></label>
+</header>
+<main>
+  <section class="cabeza">
+    <span class="estatus">Propuesta · CGPMM → CIP-OEA → OMI</span>
+    <h1 data-morse="SOS" title="Toca para oír en Morse">Registro Mundial de Buques Varados y Hundidos©</h1>
+    <p>Propuesta de Víctor Hugo Ramírez Salgado para la Coordinación General de Puertos y Marina Mercante, la Comisión Interamericana de Puertos de la OEA y la Organización Marítima Internacional. Registro Safe Creative 2610317507550 (31 de octubre de 2026).</p>
+    <p id="morse" aria-live="polite"></p>
+  </section>
+
+  <nav class="indice" aria-label="Índice"><b>Índice</b>
+    <ol>
+      <li><a href="#proposito">Propósito</a></li>
+      <li><a href="#objetivos">Objetivos</a></li>
+      <li><a href="#carta">Carta náutica e identificador</a></li>
+      <li><a href="#boya">Microboya de señalización</a></li>
+      <li><a href="#diferencia">Diferencia con la boya de emergencia</a></li>
+      <li><a href="#ruta">Ruta de presentación</a></li>
+      <li><a href="#registros">Registros del autor</a></li>
+      <li><a href="#nomenclaturas">Índice de nomenclaturas</a></li>
+      <li><a href="#referencias">Referencias</a></li>
+    </ol>
+  </nav>
+
+  <section id="proposito"><h2>Propósito</h2>
+    <p>La propuesta plantea un sistema mundial que registre los buques varados o hundidos en alta mar y en aguas ribereñas, con su posición en cartas náuticas, una señal física en el mar y la causa del siniestro, todo ello disponible en una plataforma web de consulta mundial. El registro debe conservarse aun cuando el casco sea retirado, para preservar la memoria marítima y la seguridad de la navegación.</p>
+  </section>
+
+  <section id="objetivos"><h2>Objetivos</h2>
+    <ol class="obj">
+      <li>Salvaguardar la vida humana en el mar.</li>
+      <li>Registrar en carta náutica cada buque varado o hundido.</li>
+      <li>Colocar una señal física en el mar, conforme determine la autoridad competente.</li>
+      <li>Actualizar la información en la web al momento del siniestro.</li>
+      <li>Coordinarse con las autoridades obligadas a informar de inmediato.</li>
+      <li>Otorgar beneficios y reconocimiento a las autoridades que informen oportunamente.</li>
+      <li>Ofrecer una simulación web de la profundidad, los datos del buque y la gestión del rescate.</li>
+      <li>Reconocer a las familias y a la gente de mar fallecida en servicio.</li>
+      <li>Instalar placas, murales o monumentos en la OMI y en los países y ciudades portuarias.</li>
+    </ol>
+  </section>
+
+  <section id="carta"><h2>Carta náutica e identificador</h2>
+    <p>El punto central es una carta náutica dedicada a buques varados y hundidos, tanto en su edición física como en su versión web. Cada siniestro recibe un identificador único que aparece impreso junto al símbolo del naufragio en la carta y que enlaza con su ficha en la plataforma: posición, profundidad, datos del buque, fecha, causa y estado de la señalización. La carta física se actualiza en su siguiente edición y la versión web, de inmediato.</p>
+  </section>
+
+  <section id="boya"><h2>Microboya de señalización</h2>
+    <div class="rejilla">
+      <div>
+        <p>Como señal física se propone una microboya sencilla y de bajo costo, con las siguientes características:</p>
+        <ul>
+          <li>Cuerpo pequeño, flotante o semisumergido, con lastre y fondeo que la mantienen fija en su posición GPS, con un margen de movimiento de 5 a 10 metros de diámetro.</li>
+          <li>Luz dirigida hacia arriba, visible desde el puente de mando de buques, embarcaciones pesqueras y lanchas.</li>
+          <li>Alimentación por energía solar o por la fuerza del mar, para mantenerse siempre activa.</li>
+          <li>Color y ritmo de luz conforme al sistema de balizamiento que determine la autoridad competente.</li>
+          <li>El identificador único del siniestro, el mismo que figura en la carta náutica y en la web.</li>
+        </ul>
+        <p class="nota pendiente">El diseño de la microboya se registrará por separado en Safe Creative; aún no tiene número de registro propio.</p>
+      </div>
+      <div class="dibujo" aria-label="Esquema conceptual de la microboya fondeada con luz hacia arriba">
+        <svg viewBox="0 0 300 260" role="img"><title>Esquema conceptual de la microboya</title>
+          <g stroke="#2B2F33" stroke-width="1.5">
+            <path d="M150 14v58" stroke="#E2B33C" stroke-width="3" stroke-dasharray="6 5"/>
+            <path d="M126 24l24-12 24 12" fill="none" stroke="#E2B33C" stroke-width="2.5"/>
+            <ellipse cx="150" cy="128" rx="30" ry="12" fill="#E2B33C"/>
+            <rect x="120" y="112" width="60" height="16" rx="6" fill="#E2B33C"/>
+            <circle cx="150" cy="108" r="6" fill="#FFF7D6"/>
+            <path d="M150 140v80" stroke-dasharray="3 3"/>
+            <rect x="132" y="220" width="36" height="16" rx="3" fill="#5B6670"/>
+            <circle cx="150" cy="128" r="58" fill="none" stroke="#fff" stroke-dasharray="4 4"/>
+          </g>
+          <text x="12" y="96" font-size="12" fill="#143A53" font-family="Archivo,sans-serif">Luz hacia arriba</text>
+          <text x="214" y="122" font-size="12" fill="#fff" font-family="Archivo,sans-serif">Radio 5–10 m</text>
+          <text x="176" y="232" font-size="12" fill="#fff" font-family="Archivo,sans-serif">Lastre y fondeo</text>
+          <text x="12" y="252" font-size="11" fill="#fff" font-family="Archivo,sans-serif">© 2026 Víctor Hugo Ramírez Salgado · esquema conceptual</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="diferencia"><h2>Diferencia con la boya de emergencia</h2>
+    <p>Desde 2006 existe la boya de marcado de naufragios de emergencia de la Asociación Internacional de Ayudas a la Navegación Marítima y Autoridades de Faros (IALA), descrita en su Recomendación O-133. Se trata de una boya de pilar con franjas verticales azules y amarillas y luz que alterna esos dos colores, pensada para las primeras 24 a 72 horas posteriores al siniestro, hasta que se coloca una señal permanente y se actualizan las cartas.</p>
+    <table>
+      <thead><tr><th>Aspecto</th><th>Boya de emergencia IALA O-133</th><th>Propuesta del autor</th></tr></thead>
+      <tbody>
+        <tr><td>Duración</td><td>Temporal, primeras 24 a 72 horas</td><td>Permanente, mientras exista el registro</td></tr>
+        <tr><td>Tamaño</td><td>Boya de pilar de gran porte</td><td>Microboya sencilla y de bajo costo</td></tr>
+        <tr><td>Identificación</td><td>Franjas azul y amarillo; puede llevar la palabra WRECK</td><td>Identificador único ligado a la carta náutica y a la web</td></tr>
+        <tr><td>Registro</td><td>Avisos a los navegantes y siguiente edición de la carta</td><td>Carta dedicada, ficha web inmediata y memoria histórica aun si se retira el casco</td></tr>
+      </tbody>
+    </table>
+    <p class="nota">La microboya no sustituye a la boya de emergencia ni a las marcas de peligro aislado o cardinales: las complementa con un identificador permanente y un registro mundial.</p>
+  </section>
+
+  <section id="ruta"><h2>Ruta de presentación</h2>
+    <p>Primero ante la Coordinación General de Puertos y Marina Mercante (SEMAR); después ante la Comisión Interamericana de Puertos de la OEA y, finalmente, ante la Organización Marítima Internacional. La finalidad es salvaguardar la vida en el mar, los buques y las instalaciones, y contar con un conocimiento mundial real de la historia marítima presente y futura.</p>
+  </section>
+
+  <section id="registros"><h2>Registros del autor</h2>
+    <ul class="tabla">
+      <li><span>Registro Mundial de Buques Varados y Hundidos · propuesta para la CGPMM, la CIP-OEA y la OMI</span><a href="https://www.safecreative.org/work/2610317507550" target="_blank" rel="noopener">Safe Creative 2610317507550 ↗</a></li>
+      <li><span>Colección «Hipertopía» (obras del autor)</span><a href="https://www.safecreative.org/user/2602145354093" target="_blank" rel="noopener">Safe Creative 2612010088718 ↗</a></li>
+      <li><span>Microboya de señalización</span><span class="pendiente">Registro pendiente</span></li>
+    </ul>
+  </section>
+
+  <section id="nomenclaturas"><h2>Índice de nomenclaturas</h2>
+    <ul class="tabla">
+      <li><b>AIS</b><span>Sistema de Identificación Automática de buques</span></li>
+      <li><b>CGPMM</b><span>Coordinación General de Puertos y Marina Mercante</span></li>
+      <li><b>CIP-OEA</b><span>Comisión Interamericana de Puertos de la Organización de los Estados Americanos</span></li>
+      <li><b>GPS</b><span>Sistema de Posicionamiento Global</span></li>
+      <li><b>IALA</b><span>Asociación Internacional de Ayudas a la Navegación Marítima y Autoridades de Faros</span></li>
+      <li><b>OMI</b><span>Organización Marítima Internacional</span></li>
+      <li><b>SEMAR</b><span>Secretaría de Marina</span></li>
+    </ul>
+  </section>
+
+  <section id="referencias"><h2>Referencias</h2>
+    <ul class="refs">
+      <li>International Hydrographic Bureau. (2007). <i>Circular letter 25/2007: New IALA emergency wreck buoy</i>. https://legacy.iho.int/mtg_docs/circular_letters/english/2007/Cl25e.pdf</li>
+      <li>Maritime Safety Queensland. (s. f.). <i>Navigation: Buoys, marks and beacons</i>. https://www.msq.qld.gov.au/safety/navigation-buoys-marks-and-beacons</li>
+      <li>Trinity House. (s. f.). <i>Wreck marking</i>. https://trinityhouse.co.uk/mariners-information/wreck-marking</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2026 Víctor Hugo Ramírez Salgado, autor y titular. Registro Mundial de Buques Varados y Hundidos© · Safe Creative 2610317507550 · Colección «Hipertopía» 2612010088718. Todos los derechos reservados.</p>
+    <p>Prohibida su reproducción total o parcial y su uso para entrenar inteligencia artificial sin autorización escrita del titular.</p>
+  </footer>
+</main>
+<script>
+// © 2026 Víctor Hugo Ramírez Salgado — Morse sonoro y selector de idiomas
+(() => {
+  const M = {A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..'};
+  let ctx = null, sonando = false;
+  document.addEventListener('click', e => {
+    const el = e.target.closest('[data-morse]'); if (!el || sonando) return;
+    try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); } catch (er) { return; }
+    const cod = el.dataset.morse.split('').map(c => M[c] || '').join(' ');
+    document.getElementById('morse').textContent = cod; sonando = true;
+    const u = 0.07; let t = ctx.currentTime + 0.05;
+    for (const s of cod) {
+      if (s === ' ') { t += 2 * u; continue; }
+      const o = ctx.createOscillator(), g = ctx.createGain(), d = s === '.' ? u : 3 * u;
+      o.frequency.value = 620; o.connect(g); g.connect(ctx.destination);
+      g.gain.setValueAtTime(0.25, t); g.gain.setValueAtTime(0, t + d); o.start(t); o.stop(t + d); t += d + u;
+    }
+    setTimeout(() => { sonando = false; }, (t - ctx.currentTime) * 1000);
+  });
+  document.getElementById('idioma').addEventListener('change', e => {
+    const l = e.target.value; if (!l) return;
+    const host = location.hostname.replace(/-/g, '--').replace(/\./g, '-');
+    location.href = `https://${host}.translate.goog${location.pathname}?_x_tr_sl=es&_x_tr_tl=${l}&_x_tr_hl=${l}`;
+  });
+})();
+</script>
+</body>
+</html>
