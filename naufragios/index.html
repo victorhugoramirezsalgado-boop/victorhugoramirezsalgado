@@ -63,7 +63,7 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
   <section class="cabeza">
     <span class="estatus">Propuesta · CGPMM → CIP-OEA → OMI</span>
     <h1 data-morse="SOS" title="Toca para oír en Morse">Registro Mundial de Buques Varados y Hundidos©</h1>
-    <p>Propuesta de Víctor Hugo Ramírez Salgado para la Coordinación General de Puertos y Marina Mercante, la Comisión Interamericana de Puertos de la OEA y la Organización Marítima Internacional. Registro Safe Creative 2610317507550 (31 de octubre de 2026).</p>
+    <p>Propuesta de Víctor Hugo Ramírez Salgado para la Coordinación General de Puertos y Marina Mercante, la Comisión Interamericana de Puertos de la OEA y la Organización Marítima Internacional. Registro Safe Creative 2610317507550 (31 de octubre de 2026). Actualizada el 20 de diciembre de 2026.</p>
     <p id="morse" aria-live="polite"></p>
   </section>
 
@@ -72,9 +72,17 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
       <li><a href="#proposito">Propósito</a></li>
       <li><a href="#objetivos">Objetivos</a></li>
       <li><a href="#carta">Carta náutica e identificador</a></li>
-      <li><a href="#boya">Microboya de señalización</a></li>
+      <li><a href="#problema">El problema en cifras</a></li>
+      <li><a href="#casos">Casos que la justifican</a></li>
+      <li><a href="#boya">Microboya de naufragio</a></li>
       <li><a href="#diferencia">Diferencia con la boya de emergencia</a></li>
+      <li><a href="#criterio">Solo donde haga falta</a></li>
+      <li><a href="#marco">Marco jurídico</a></li>
+      <li><a href="#antecedentes">Propuestas previas</a></li>
+      <li><a href="#costo">Costo estimado</a></li>
       <li><a href="#ruta">Ruta de presentación</a></li>
+      <li><a href="#trazabilidad">Relación con Trazabilidad de contenedores</a></li>
+      <li><a href="#resumen">Documentación</a></li>
       <li><a href="#registros">Registros del autor</a></li>
       <li><a href="#nomenclaturas">Índice de nomenclaturas</a></li>
       <li><a href="#referencias">Referencias</a></li>
@@ -103,18 +111,42 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
     <p>El punto central es una carta náutica dedicada a buques varados y hundidos, tanto en su edición física como en su versión web. Cada siniestro recibe un identificador único que aparece impreso junto al símbolo del naufragio en la carta y que enlaza con su ficha en la plataforma: posición, profundidad, datos del buque, fecha, causa y estado de la señalización. La carta física se actualiza en su siguiente edición y la versión web, de inmediato.</p>
   </section>
 
-  <section id="boya"><h2>Microboya de señalización</h2>
+  <section id="problema"><h2>El problema en cifras</h2>
+    <table>
+      <thead><tr><th>Indicador</th><th>Dato</th><th>Fuente</th></tr></thead>
+      <tbody>
+        <tr><td>Flota mercante mundial (≥ 100 GT), inicio de 2026</td><td>≈ 115,655 buques</td><td>UNCTAD (2026)</td></tr>
+        <tr><td>Flota pesquera mundial</td><td>≈ 4.1 millones de embarcaciones</td><td>FAO, citada por PPI (2026)</td></tr>
+        <tr><td>Incidentes de buques &gt; 100 GT</td><td>2,818 en 2025 (3,353 en 2024)</td><td>Allianz Commercial (2026)</td></tr>
+        <tr><td>Pérdidas totales</td><td>43 en 2025; 905 en la última década; más de 200 al año en la década de 1990</td><td>Allianz Commercial (2025, 2026)</td></tr>
+        <tr><td>Naufragios en el fondo marino</td><td>≈ 3 millones; menos del 1 % explorado</td><td>UNESCO</td></tr>
+        <tr><td>Rutas más transitadas</td><td>Canal de la Mancha, más de 500 buques al día; Malaca, ≈ 94,000 al año</td><td>Foro Económico Mundial (2024)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="casos"><h2>Casos que la justifican</h2>
+    <ul>
+      <li><b><i>Titanic</i> (1912).</b> Su hundimiento dio origen al primer Convenio para la Seguridad de la Vida Humana en el Mar (SOLAS, 1914).</li>
+      <li><b><i>Tricolor</i> (Canal de la Mancha, 2002–2003).</b> Tras hundirse, otros dos buques chocaron contra su casco pese a boyas iluminadas y avisos por radio; de ahí surgió la boya de emergencia IALA O-133.</li>
+      <li><b>Cutro, Italia (2023).</b> Al menos 94 personas murieron cuando una embarcación chocó contra rocas a pocos metros de la orilla.</li>
+      <li><b>Ensenada, Baja California.</b> Buque abandonado con riesgo de hundirse en la bahía (2017), yate encallado en La Salina (sep 2026), naufragio a ≈ 225 km al oeste con 11 desaparecidos (oct 2026) y un buque varado a 30–50 m de la playa en la zona de Cuatro Casas, con neblina frecuente en la costa.</li>
+    </ul>
+    <p class="nota pendiente">El caso de Cuatro Casas es un reporte del autor; falta confirmar el nombre del buque, la fecha y su señalización.</p>
+  </section>
+
+  <section id="boya"><h2>Microboya de naufragio</h2>
     <div class="rejilla">
       <div>
-        <p>Como señal física se propone una microboya sencilla y de bajo costo, con las siguientes características:</p>
+        <p>Como señal física se propone una microboya permanente, que se coloca cuando la autoridad retira la boya grande de emergencia, para que el naufragio no se pierda de vista:</p>
         <ul>
-          <li>Cuerpo pequeño, flotante o semisumergido, con lastre y fondeo que la mantienen fija en su posición GPS, con un margen de movimiento de 5 a 10 metros de diámetro.</li>
-          <li>Luz dirigida hacia arriba, visible desde el puente de mando de buques, embarcaciones pesqueras y lanchas.</li>
-          <li>Alimentación por energía solar o por la fuerza del mar, para mantenerse siempre activa.</li>
-          <li>Color y ritmo de luz conforme al sistema de balizamiento que determine la autoridad competente.</li>
+          <li>Pequeña, segura y de bajo costo, diseñada para no causar daño si una embarcación la toca.</li>
+          <li>Autosuficiente en energía, para mantenerse siempre activa sin mantenimiento frecuente.</li>
+          <li>Identificable a simple vista y por medios electrónicos como señal de naufragio, con información útil para embarcaciones menores y buzos.</li>
+          <li>Colores y ritmo de luz conforme al sistema de balizamiento que determine la autoridad competente.</li>
           <li>El identificador único del siniestro, el mismo que figura en la carta náutica y en la web.</li>
         </ul>
-        <p class="nota pendiente">El diseño de la microboya se registrará por separado en Safe Creative; aún no tiene número de registro propio.</p>
+        <p class="nota pendiente">Herramienta propuesta por el autor. Sus especificaciones técnicas no se comparten públicamente porque el diseño se encuentra en proceso de registro.</p>
       </div>
       <div class="dibujo" aria-label="Esquema conceptual de la microboya fondeada con luz hacia arriba">
         <svg viewBox="0 0 300 260" role="img"><title>Esquema conceptual de la microboya</title>
@@ -143,23 +175,60 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
       <thead><tr><th>Aspecto</th><th>Boya de emergencia IALA O-133</th><th>Propuesta del autor</th></tr></thead>
       <tbody>
         <tr><td>Duración</td><td>Temporal, primeras 24 a 72 horas</td><td>Permanente, mientras exista el registro</td></tr>
-        <tr><td>Tamaño</td><td>Boya de pilar de gran porte</td><td>Microboya sencilla y de bajo costo</td></tr>
-        <tr><td>Identificación</td><td>Franjas azul y amarillo; puede llevar la palabra WRECK</td><td>Identificador único ligado a la carta náutica y a la web</td></tr>
+        <tr><td>Tamaño</td><td>Boya de pilar de gran porte</td><td>Microboya pequeña y de bajo costo</td></tr>
+        <tr><td>Identificación</td><td>Franjas azul y amarillo; puede llevar la palabra WRECK</td><td>Señal de naufragio visible y electrónica, con identificador único ligado a la carta y a la web</td></tr>
         <tr><td>Registro</td><td>Avisos a los navegantes y siguiente edición de la carta</td><td>Carta dedicada, ficha web inmediata y memoria histórica aun si se retira el casco</td></tr>
       </tbody>
     </table>
     <p class="nota">La microboya no sustituye a la boya de emergencia ni a las marcas de peligro aislado o cardinales: las complementa con un identificador permanente y un registro mundial.</p>
   </section>
 
+  <section id="criterio"><h2>Solo donde haga falta</h2>
+    <p>La propuesta no busca llenar el mar de boyas. Conforme al principio de proporcionalidad del Convenio de Nairobi (art. 2) y a sus criterios de peligro (art. 6), que incluyen la profundidad del agua sobre los restos, la cercanía a rutas y el tipo de tráfico, los naufragios profundos y alejados quedan solo en el registro web y en la carta; la microboya se coloca donde el riesgo lo justifique, por ejemplo junto a playas, en accesos a puertos o sobre cascos someros. El fin último es la prevención: que haya menos hundimientos y varadas.</p>
+  </section>
+
+  <section id="marco"><h2>Marco jurídico</h2>
+    <table>
+      <thead><tr><th>Instrumento</th><th>Contenido pertinente</th></tr></thead>
+      <tbody>
+        <tr><td>SOLAS, capítulo V, regla 9</td><td>Servicios hidrográficos y cartas náuticas actualizadas.</td></tr>
+        <tr><td>SOLAS, capítulo V, regla 13</td><td>Establecimiento y operación de ayudas a la navegación.</td></tr>
+        <tr><td>SOLAS, capítulo V, regla 31</td><td><span class="pendiente">Mensajes de peligro (redacción por verificar en la edición consolidada 2024).</span></td></tr>
+        <tr><td>Convenio de Nairobi (OMI, 2007; en vigor desde 2015)</td><td>Notificación, localización, señalización y remoción de restos; el propietario y su asegurador cubren el costo; seguro obligatorio para buques de 300 GT o más.</td></tr>
+        <tr><td>IALA R1001 y O-133</td><td>Sistema de balizamiento y boya de emergencia para naufragios.</td></tr>
+        <tr><td>Ley de Navegación y Comercio Marítimos (México)</td><td>La SEMAR es la autoridad marítima; art. 168, embarcaciones hundidas, semihundidas o varadas.</td></tr>
+      </tbody>
+    </table>
+    <p class="nota pendiente">Por verificar: si México es parte del Convenio de Nairobi.</p>
+  </section>
+
+  <section id="antecedentes"><h2>Propuestas previas</h2>
+    <p>Existen antecedentes valiosos: el Comité Jurídico de la OMI tuvo el tema de la remoción de restos en su agenda durante más de 30 años hasta adoptar el Convenio de Nairobi; la Asamblea Parlamentaria del Consejo de Europa recomendó crear una base de datos europea de naufragios; la CIP-OEA mencionó la gestión de restos de naufragios en su Declaración de Panamá (2010), y la coalición Project Tangaroa presentó en la Conferencia de la ONU sobre los Océanos (2025) el Manifiesto de Malta sobre los ≈ 8,500 naufragios potencialmente contaminantes.</p>
+    <p class="nota pendiente">En las fuentes consultadas no se encontró una propuesta que integre registro mundial en línea, carta náutica actualizada y marca física permanente para la seguridad de la vida en el mar.</p>
+  </section>
+
+  <section id="costo"><h2>Costo estimado</h2>
+    <p>Aún no hay costo definitivo: es una propuesta. Como referencia de mercado, una boya marcadora con luz solar cuesta alrededor de USD $449–$475 y una linterna LED solar marina de 4 millas, USD $699; la microboya se estima en USD $450–$1,200 por unidad, sin incluir equipo electrónico, fondeo ni instalación, que están por cotizar. Conforme al Convenio de Nairobi, el costo corresponde al propietario del buque y a su asegurador.</p>
+  </section>
+
   <section id="ruta"><h2>Ruta de presentación</h2>
-    <p>Primero ante la Coordinación General de Puertos y Marina Mercante (SEMAR); después ante la Comisión Interamericana de Puertos de la OEA y, finalmente, ante la Organización Marítima Internacional. La finalidad es salvaguardar la vida en el mar, los buques y las instalaciones, y contar con un conocimiento mundial real de la historia marítima presente y futura.</p>
+    <p>Primero ante la Coordinación General de Puertos y Marina Mercante (SEMAR); después ante la Comisión Interamericana de Puertos de la OEA y, finalmente, ante la Organización Marítima Internacional. La finalidad es salvaguardar la vida en el mar, los buques y las instalaciones, y contar con un conocimiento mundial real de la historia marítima presente y futura. A la OMI se llega por conducto de México, como Estado miembro.</p>
+  </section>
+
+  <section id="trazabilidad"><h2>Relación con Trazabilidad de contenedores</h2>
+    <p>Esta propuesta forma parte de la línea de investigación de <a href="https://tcontenedores.com/investigacion/#naufragios" target="_blank" rel="noopener">Trazabilidad de contenedores© ↗</a> (Safe Creative 2610317507741), del mismo autor, que también contempla el riesgo de que estructuras dañadas vuelvan al transporte marítimo.</p>
+  </section>
+
+  <section id="resumen"><h2>Documentación</h2>
+    <p class="nota">El resumen ejecutivo y el anexo técnico completo se entregan a las autoridades a solicitud. Los elementos de diseño en proceso de registro no se publican.</p>
   </section>
 
   <section id="registros"><h2>Registros del autor</h2>
     <ul class="tabla">
       <li><span>Registro Mundial de Buques Varados y Hundidos · propuesta para la CGPMM, la CIP-OEA y la OMI</span><a href="https://www.safecreative.org/work/2610317507550" target="_blank" rel="noopener">Safe Creative 2610317507550 ↗</a></li>
       <li><span>Colección «Hipertopía» (obras del autor)</span><a href="https://www.safecreative.org/user/2602145354093" target="_blank" rel="noopener">Safe Creative 2612010088718 ↗</a></li>
-      <li><span>Microboya de señalización</span><span class="pendiente">Registro pendiente</span></li>
+      <li><span>Microboya de naufragio</span><span class="pendiente">Registro pendiente</span></li>
+      <li><span>Trazabilidad de contenedores©</span><a href="https://www.safecreative.org/work/2610317507741" target="_blank" rel="noopener">Safe Creative 2610317507741 ↗</a></li>
     </ul>
   </section>
 
@@ -169,17 +238,30 @@ footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-si
       <li><b>CGPMM</b><span>Coordinación General de Puertos y Marina Mercante</span></li>
       <li><b>CIP-OEA</b><span>Comisión Interamericana de Puertos de la Organización de los Estados Americanos</span></li>
       <li><b>GPS</b><span>Sistema de Posicionamiento Global</span></li>
+      <li><b>GT</b><span>Arqueo bruto</span></li>
       <li><b>IALA</b><span>Asociación Internacional de Ayudas a la Navegación Marítima y Autoridades de Faros</span></li>
       <li><b>OMI</b><span>Organización Marítima Internacional</span></li>
+      <li><b>SOLAS</b><span>Convenio Internacional para la Seguridad de la Vida Humana en el Mar</span></li>
       <li><b>SEMAR</b><span>Secretaría de Marina</span></li>
     </ul>
   </section>
 
   <section id="referencias"><h2>Referencias</h2>
+    <p class="nota">APA 7.ª edición · consultadas el 20 de diciembre de 2026.</p>
     <ul class="refs">
+      <li>Allianz Commercial. (2026). <i>Safety and Shipping Review 2026</i>. https://commercial.allianz.com/news-and-insights/reports/safetyshipping.html</li>
+      <li>Asamblea Parlamentaria del Consejo de Europa. (s. f.). <i>Doc. 13079</i>. https://pace.coe.int/en/files/13079/pdf</li>
+      <li>Cedre. (s. f.). <i>Tricolor/Kariba</i>. https://cedre.fr/en/resources/incident-information-sheets/tricolor-kariba</li>
+      <li>Comisión Interamericana de Puertos. (2010). <i>Declaración de Panamá</i>. https://archive.iwlearn.net/oas.org/cip/docs/documentos_importantes/declaracion_panama.pdf</li>
+      <li>El Imparcial. (2026, 18 de octubre). <i>Rescatan a 16 mexicanos tras naufragio cerca de Ensenada</i>. https://www.elimparcial.com/mundo/2026/10/18/operativo-en-el-pacifico-rescatan-a-16-mexicanos-tras-naufragio-cerca-de-ensenada-y-buscan-a-11-desaparecidos/</li>
+      <li>International Maritime Organization. (s. f.). <i>Nairobi International Convention on the Removal of Wrecks</i>. https://www.imo.org/en/about/conventions/pages/nairobi-international-convention-on-the-removal-of-wrecks.aspx</li>
+      <li>International Maritime Organization. (2024). <i>SOLAS: Consolidated edition 2024</i>. https://imo-epublications.org/content/books/9789280117936</li>
       <li>International Hydrographic Bureau. (2007). <i>Circular letter 25/2007: New IALA emergency wreck buoy</i>. https://legacy.iho.int/mtg_docs/circular_letters/english/2007/Cl25e.pdf</li>
       <li>Maritime Safety Queensland. (s. f.). <i>Navigation: Buoys, marks and beacons</i>. https://www.msq.qld.gov.au/safety/navigation-buoys-marks-and-beacons</li>
+      <li>Médicos Sin Fronteras. (2024). <i>Numbers on coffins</i>. https://www.doctorswithoutborders.org/latest/numbers-coffins-lives-and-dreams-lost-deadly-mediterranean-sea</li>
       <li>Trinity House. (s. f.). <i>Wreck marking</i>. https://trinityhouse.co.uk/mariners-information/wreck-marking</li>
+      <li>UNCTAD. (2026). <i>Maritime and other transport</i>. https://unctadstat.unctad.org/insights/theme/25</li>
+      <li>World Economic Forum. (2024). <i>These are the world's most vital waterways for global trade</i>. https://www.weforum.org/stories/2024/02/worlds-busiest-ocean-shipping-routes-trade/</li>
     </ul>
   </section>
 
