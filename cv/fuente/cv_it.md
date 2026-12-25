@@ -196,8 +196,9 @@ Ha 54 opere registrate presso Safe Creative e 2 certificazioni di pagine web con
 | 23 | Portafoglio di domini e siti web dell'autore | 2611017524083 |
 | 24 | Piattaforma SOSistem™, serie A (da 6.7 a 7.4) e serie B (da 7.5.0 a B.8.2.2) | 2611097590053 |
 | 25 | Gioco del Cubo© e Cubo dell'Apprendimento© (Gioco 360, tre livelli e Cubo della Lingua) | 2611097590138 |
-| 26 | Ipercubo 33©, Econotopía© 3.0: linguaggio multinumerico e multidimensionale del Cubo della Comunicazione | 2611097590497 |
-Ha inoltre 15 opere registrate, i cui titoli non sono pubblicati: 2611037540810, 2611097590152, 2611097590411, 2611097590442, 2611097590466, 2611237733234, 2612127915662, 2612228024805, 2612228027790, 2612248042094, 2612248056695, 2612248056701, 2612248056718, 2612248056725 e 2612248056732. A queste si aggiunge VHRS-118 «Cuore della tavola periodica» (2611187687748). Totale al 25 dicembre 2026: 54 registrazioni, tutte verificabili tramite numero su Safe Creative.
+| 26 | Logo SOSistem™ e cubo rotante (cubo di segnali con Morse e bandiere) | 2611097590442 |
+| 27 | Ipercubo 33©, Econotopía© 3.0: linguaggio multinumerico e multidimensionale del Cubo della Comunicazione | 2611097590497 |
+Ha inoltre 14 opere registrate, i cui titoli non sono pubblicati: 2611037540810, 2611097590152, 2611097590411, 2611097590466, 2611237733234, 2612127915662, 2612228024805, 2612228027790, 2612248042094, 2612248056695, 2612248056701, 2612248056718, 2612248056725 e 2612248056732. A queste si aggiunge VHRS-118 «Cuore della tavola periodica» (2611187687748). Totale al 25 dicembre 2026: 54 registrazioni, tutte verificabili tramite numero su Safe Creative.
 ### Siti web dell'autore
 | Progetto | Sito |
 | Víctor Hugo Ramírez Salgado: biblioteca delle opere e pannello delle registrazioni | victorhugoramirezsalgado.com (e /panel, /hipercubo33) |

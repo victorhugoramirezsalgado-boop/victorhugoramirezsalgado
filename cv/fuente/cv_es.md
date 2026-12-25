@@ -196,8 +196,9 @@ Tiene 54 obras registradas en Safe Creative y 2 certificaciones de página web c
 | 23 | Cartera de dominios y sitios web del autor | 2611017524083 |
 | 24 | Plataforma SOSistem™, serie A (6.7 a 7.4) y serie B (7.5.0 a B.8.2.2) | 2611097590053 |
 | 25 | Juego del Cubo© y Cubo de Aprendizaje© (Juego 360, tres niveles y Cubo del Idioma) | 2611097590138 |
-| 26 | Hipercubo 33©, Econotopía© 3.0: lenguaje multinumérico y multidimensional del Cubo de la Comunicación | 2611097590497 |
-Además tiene 15 obras registradas cuyos títulos no se publican: 2611037540810, 2611097590152, 2611097590411, 2611097590442, 2611097590466, 2611237733234, 2612127915662, 2612228024805, 2612228027790, 2612248042094, 2612248056695, 2612248056701, 2612248056718, 2612248056725 y 2612248056732. A estas se suma VHRS-118 «Corazón de la tabla periódica» (2611187687748). Total al 25 de diciembre de 2026: 54 registros, todos verificables por su número en Safe Creative.
+| 26 | Logotipo SOSistem™ y cubo giratorio (cubo de señales con Morse y banderas) | 2611097590442 |
+| 27 | Hipercubo 33©, Econotopía© 3.0: lenguaje multinumérico y multidimensional del Cubo de la Comunicación | 2611097590497 |
+Además tiene 14 obras registradas cuyos títulos no se publican: 2611037540810, 2611097590152, 2611097590411, 2611097590466, 2611237733234, 2612127915662, 2612228024805, 2612228027790, 2612248042094, 2612248056695, 2612248056701, 2612248056718, 2612248056725 y 2612248056732. A estas se suma VHRS-118 «Corazón de la tabla periódica» (2611187687748). Total al 25 de diciembre de 2026: 54 registros, todos verificables por su número en Safe Creative.
 ### Sitios web del autor
 | Proyecto | Sitio |
 | Víctor Hugo Ramírez Salgado: biblioteca de obras y panel de registros | victorhugoramirezsalgado.com (y /panel, /hipercubo33) |

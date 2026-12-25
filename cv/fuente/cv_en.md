@@ -196,8 +196,9 @@ He holds 54 works registered with Safe Creative and 2 web page certifications wi
 | 23 | Portfolio of the author's domains and websites | 2611017524083 |
 | 24 | SOSistem™ platform, series A (6.7 to 7.4) and series B (7.5.0 to B.8.2.2) | 2611097590053 |
 | 25 | Cube Game© and Learning Cube© (Game 360, three levels and Language Cube) | 2611097590138 |
-| 26 | Hypercube 33©, Econotopía© 3.0: multinumeric and multidimensional language of the Communication Cube | 2611097590497 |
-He also holds 15 registered works whose titles are not published: 2611037540810, 2611097590152, 2611097590411, 2611097590442, 2611097590466, 2611237733234, 2612127915662, 2612228024805, 2612228027790, 2612248042094, 2612248056695, 2612248056701, 2612248056718, 2612248056725 and 2612248056732. To these is added VHRS-118 “Heart of the periodic table” (2611187687748). Total as of 25 December 2026: 54 registrations, all verifiable by number at Safe Creative.
+| 26 | SOSistem™ logo and rotating cube (signal cube with Morse code and flags) | 2611097590442 |
+| 27 | Hypercube 33©, Econotopía© 3.0: multinumeric and multidimensional language of the Communication Cube | 2611097590497 |
+He also holds 14 registered works whose titles are not published: 2611037540810, 2611097590152, 2611097590411, 2611097590466, 2611237733234, 2612127915662, 2612228024805, 2612228027790, 2612248042094, 2612248056695, 2612248056701, 2612248056718, 2612248056725 and 2612248056732. To these is added VHRS-118 “Heart of the periodic table” (2611187687748). Total as of 25 December 2026: 54 registrations, all verifiable by number at Safe Creative.
 ### Author's websites
 | Project | Site |
 | Víctor Hugo Ramírez Salgado: library of works and registration panel | victorhugoramirezsalgado.com (and /panel, /hipercubo33) |
