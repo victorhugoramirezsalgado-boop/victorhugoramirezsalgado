@@ -7,7 +7,7 @@ const paginaObra=k=>`obra.html?id=${slug(P[k][1])}`;
 function vista(k,v){
  if(k<0){
   let g='',lis='';
-  P.forEach(([gr,n],i)=>{if(gr!==g){g=gr;lis+=`<li class="g">${gr}</li>`}lis+=`<li><a data-ir="${i}">${n}</a><span class="n">${i+1}</span></li>`});
+  P.forEach(([,n],i)=>{const gr=FAM[n][1];if(gr!==g){g=gr;lis+=`<li class="g">${gr}</li>`}lis+=`<li><a data-ir="${i}">${n}</a><span class="n">${i+1}</span></li>`});
   return [`<div class="cap">Biblioteca de obras</div><div class="img">${I.cubo}</div><h3>Índice</h3><div class="dom">Víctor Hugo Ramírez Salgado</div><div class="dom">${P.length} obras registradas</div><p class="abrir">Toca una obra o usa «Siguiente» para pasar la página</p>`,
           `<ol class="indice-l">${lis}</ol>`];
  }
@@ -61,7 +61,7 @@ const ampliar=on=>{document.body.classList.toggle('ampliado',on);if(!on)history.
 amp.onclick=()=>ampliar(false);
 // estante: cada obra como libro cerrado; al tocarlo se abre el libro en esa obra
 const est=document.getElementById('estante');
-est.innerHTML=P.map(([g,n,d,i,t,r],k)=>`<article class="tapa" tabindex="0" data-k="${k}" aria-label="Abrir ${n}">${k%3===1?CLIP:''}<div class="cap">${g}</div><div class="img">${I[i]}</div><h3>${n}</h3><div class="dom">${d}</div><div class="reg">Safe Creative n.º ${r}</div>${fotoObra(n)}<span class="num">${k+1}</span></article>`).join('');
+est.innerHTML=P.map(([g,n,d,i,t,r],k)=>`${k&&FAM[P[k-1][1]][0]===FAM[n][0]?'':`<h3 class="fam fam-${FAM[n][0]}">${FAM[n][1]}</h3>`}<article class="tapa fam-${FAM[n][0]}" tabindex="0" data-k="${k}" aria-label="Abrir ${n}">${k%3===1?CLIP:''}<div class="cap">${g}</div><div class="img">${I[i]}</div><h3>${n}</h3><div class="dom">${d}</div><div class="reg">Safe Creative n.º ${r}</div>${fotoObra(n)}<span class="num">${k+1}</span></article>`).join('');
 const abrir=nk=>{k=nk;v='a';ampliar(true);pinta()};
 est.onclick=e=>{const t=e.target.closest('.tapa');if(t)abrir(+t.dataset.k)};
 est.onkeydown=e=>{const t=e.target.closest('.tapa');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();abrir(+t.dataset.k)}};
